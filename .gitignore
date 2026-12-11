@@ -176,3 +176,8 @@ zig-out/
 
 # Dependency tarballs
 *.tar.xz
+
+# party.py: local tarball copies and staging dirs, lock file, temp files
+tarball/
+.party.lock
+.party-tmp.*

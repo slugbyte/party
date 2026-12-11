@@ -1,0 +1,88 @@
+{
+  "tarballs": [
+    {
+      "name": "fontconfig-2.17.1.tar.xz",
+      "sha256": "9f5cae93f4fffc1fbc05ae99cdfc708cd60dfd6612ffc0512827025c026fa541",
+      "tar_sha256": "c23d47ff274778870bf64ed1ca79e28e45b662a4cb03a433ec2ac420471030bd",
+      "upstream": "https://gitlab.freedesktop.org/api/v4/projects/890/packages/generic/fontconfig/2.17.1/fontconfig-2.17.1.tar.xz",
+      "upstream_sha256": "9f5cae93f4fffc1fbc05ae99cdfc708cd60dfd6612ffc0512827025c026fa541"
+    },
+    {
+      "name": "freetype-2.14.1.tar.xz",
+      "sha256": "32427e8c471ac095853212a37aef816c60b42052d4d9e48230bab3bdf2936ccc",
+      "tar_sha256": "00229e2abf31ad975af1f50576010a1d592957d8b7ce44ce4ea937176b7dcd9f",
+      "upstream": "https://downloads.sourceforge.net/project/freetype/freetype2/2.14.1/freetype-2.14.1.tar.xz",
+      "upstream_sha256": "32427e8c471ac095853212a37aef816c60b42052d4d9e48230bab3bdf2936ccc"
+    },
+    {
+      "name": "giflib-6.1.3.tar.xz",
+      "sha256": "0f7f4cc2bfaae59204622a8c1e6ea43804a0d390432f74f1c3ec689986f7be1d",
+      "tar_sha256": "befbefa943ec5585c894180764a75c574aa61447388de312e0a311591c36483a",
+      "upstream": "https://downloads.sourceforge.net/project/giflib/giflib-6.x/giflib-6.1.3.tar.gz",
+      "upstream_sha256": "b65b66b99f0424b93525f987386f22fc5efb9da2bfc92ad4a532249aaffbab0e"
+    },
+    {
+      "name": "glad-2.0.8.tar.xz",
+      "sha256": "896557d5730c229d503b2a076fd526897e542e025269cb221a0150e3d903d399",
+      "tar_sha256": "804af9095e743bc2509f348daacfa7750476047a41c5484ead2706d0093a19c8",
+      "upstream": null,
+      "upstream_sha256": null
+    },
+    {
+      "name": "harfbuzz-12.3.2.tar.xz",
+      "sha256": "6f6db164359a2da5a84ef826615b448b33e6306067ad829d85d5b0bf936f1bb8",
+      "tar_sha256": "38d81c174907727fa417e204bb673e77dccf23f759d70db3a903e97276a5bc5b",
+      "upstream": "https://github.com/harfbuzz/harfbuzz/releases/download/12.3.2/harfbuzz-12.3.2.tar.xz",
+      "upstream_sha256": "6f6db164359a2da5a84ef826615b448b33e6306067ad829d85d5b0bf936f1bb8"
+    },
+    {
+      "name": "libjpeg-turbo-3.2.1.tar.xz",
+      "sha256": "7a5233443acfcc7b5ee1788a07e77f86e7bb6243de8c83f7561f99efed11b676",
+      "tar_sha256": "34d59c2501302953d31bbdad34cde01db8bd3b91cb2209cfa8131c5b36702d79",
+      "upstream": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.1/libjpeg-turbo-3.2.1.tar.gz",
+      "upstream_sha256": "c27ad72a68da151177929aa969ae773a2da5ac2af9ce946079314fdac8cece7f"
+    },
+    {
+      "name": "libpng-1.6.55.tar.xz",
+      "sha256": "d925722864837ad5ae2a82070d4b2e0603dc72af44bd457c3962298258b8e82d",
+      "tar_sha256": "a26aad1cb94d0c79ae28404f803c753cba88c2890c027ec41fbe20e2e2368c72",
+      "upstream": "https://downloads.sourceforge.net/project/libpng/libpng16/1.6.55/libpng-1.6.55.tar.xz",
+      "upstream_sha256": "d925722864837ad5ae2a82070d4b2e0603dc72af44bd457c3962298258b8e82d"
+    },
+    {
+      "name": "libunibreak-6.1.tar.xz",
+      "sha256": "ed9fd93167840025b3307b8942ce7c05b956646cb1baae3b37842b6f8a2b6e76",
+      "tar_sha256": "4cce91e27aa87c0daf671fba0e18e25a926e7b515988557bfd9b605d844e0eee",
+      "upstream": "https://github.com/adah1972/libunibreak/releases/download/libunibreak_6_1/libunibreak-6.1.tar.gz",
+      "upstream_sha256": "cc4de0099cf7ff05005ceabff4afed4c582a736abc38033e70fdac86335ce93f"
+    },
+    {
+      "name": "libwebp-1.6.0.tar.xz",
+      "sha256": "8ce59726a4aaec63a9c2c3bd643f142ea5d04fbdc94603942e367e40d161a9aa",
+      "tar_sha256": "7f158e50f55ff7bf5cd2e6c4014cb796e04e8685ab19c12fb27f8cb50e565802",
+      "upstream": "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz",
+      "upstream_sha256": "e4ab7009bf0629fd11982d4c2aa83964cf244cffba7347ecd39019a9e38c4564"
+    },
+    {
+      "name": "libxml2-v2.15.2.tar.xz",
+      "sha256": "dba9e1fff828278bd7ee879e5e36567c0bd537309da113593b69009c16865880",
+      "tar_sha256": "539bb4aa0a674c6b257a4f278d286d727ea01dbb6bbe67ad875a13507686f2a7",
+      "upstream": "https://gitlab.gnome.org/GNOME/libxml2/-/archive/v2.15.2/libxml2-v2.15.2.tar.gz",
+      "upstream_sha256": "0380419e8edcafe8425cb39a84cda3a477672ca66793b15545394eb0e4f6f47f"
+    },
+    {
+      "name": "stb_image-2.29.tar.xz",
+      "sha256": "de97c271fec34334d9513b5fa9ccc2558f05632804f6c183a954fe985215b706",
+      "tar_sha256": "8f728a5544a51e8f592df4df4041aa06ade450c255273c62dcc8d8359eb7c5c4",
+      "upstream": null,
+      "upstream_sha256": null
+    },
+    {
+      "name": "zlib-1.3.1.tar.xz",
+      "sha256": "38ef96b8dfe510d42707d9c781877914792541133e1870841463bfa73f883e32",
+      "tar_sha256": "044f6f2ec86d043650075aa0fbbeefb76b718b58e7a43dba1b1549dcfb42392d",
+      "upstream": "https://github.com/madler/zlib/releases/download/v1.3.1/zlib-1.3.1.tar.xz",
+      "upstream_sha256": "38ef96b8dfe510d42707d9c781877914792541133e1870841463bfa73f883e32"
+    }
+  ]
+}

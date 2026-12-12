@@ -50,6 +50,13 @@
       "upstream_sha256": "d925722864837ad5ae2a82070d4b2e0603dc72af44bd457c3962298258b8e82d"
     },
     {
+      "name": "libpng-1.6.59.tar.xz",
+      "sha256": "d80dd2a38a37f803cb9b6ac7b14bd6e74ddc3b654780a8380bdf93523fdb4389",
+      "tar_sha256": "de225c673e1148bfa30f3fd16fcb4adf36507026ab60941ca9c9d7f95374f3d3",
+      "upstream": "https://downloads.sourceforge.net/project/libpng/libpng16/1.6.59/libpng-1.6.59.tar.xz",
+      "upstream_sha256": "d80dd2a38a37f803cb9b6ac7b14bd6e74ddc3b654780a8380bdf93523fdb4389"
+    },
+    {
       "name": "libunibreak-6.1.tar.xz",
       "sha256": "ed9fd93167840025b3307b8942ce7c05b956646cb1baae3b37842b6f8a2b6e76",
       "tar_sha256": "4cce91e27aa87c0daf671fba0e18e25a926e7b515988557bfd9b605d844e0eee",
